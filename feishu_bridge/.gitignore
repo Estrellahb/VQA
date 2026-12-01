@@ -1,0 +1,6 @@
+.env.local
+state.db
+state.db-shm
+state.db-wal
+logs/
+__pycache__/

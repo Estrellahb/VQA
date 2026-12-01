@@ -1,0 +1,22 @@
+{
+  "source_url": "",
+  "title": "",
+  "category": "",
+  "subcategory": "",
+  "creator": "",
+  "series": "",
+  "tags": [],
+  "screen": {
+    "english": "unknown",
+    "subtitles": "unknown",
+    "watermark": "unknown",
+    "content": "unknown",
+    "visual_answerability": "unknown"
+  },
+  "observation_scope": "preview",
+  "potential_targets": [],
+  "diversity_review": {
+    "compared_ids": [],
+    "difference": ""
+  }
+}

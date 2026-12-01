@@ -1,0 +1,8 @@
+{
+  "models": [
+    "gemini-4-neon",
+    "claude-opus-5-5"
+  ],
+  "rounds": 2,
+  "gemini_fps": "auto"
+}

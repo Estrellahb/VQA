@@ -1,0 +1,31 @@
+1. 环境
+安装Python 3.10+和FFmpeg/ffprobe，使python、ffmpeg、ffprobe可从终端调用。Windows也可使用py -3。
+从本包workflow目录运行：
+  python workflow_cli.py doctor
+按输出补缺项。官方工具附带的部分二进制面向其他平台，不应当作Windows依赖已安装。
+可运行 python install_skill.py 安装捆绑skill。遇到同名不同版本按现有脚本处理，不自动覆盖同事的个人skill；也可直接引用本包skill路径。
+
+2. 本机路径与库
+source视频：同事实际可读取的文件；交接examples不是待领取素材。
+输出：本包results_for_review或同事指定目录。
+共享库：团队实际生产库/catalog；先读sourcing/README.md。历史快照只能辅助去重，不可冒充总库已同步。
+新工作应使用相对路径或本机路径，不能运行原机器LOCAL_SETUP、local-env或下载配置；这些文件未纳入本包。
+
+3. 现有脚本顺序（示意，替换路径）
+  python sourcing/catalog.py --db shared/catalog.sqlite plan --count 1 --category "Culture & Politics"
+  python sourcing/catalog.py --db shared/catalog.sqlite check --candidate candidate.json
+  python sourcing/catalog.py --db shared/catalog.sqlite reserve --candidate candidate.json --video videos/VIDEO.mp4 --receipt admission.json
+  python workflow_cli.py init --admission admission.json --video videos/VIDEO.mp4 --out jobs/VIDEO_ID --title "TITLE" --category "Culture & Politics" --subcategory "ACTUAL_SUBCATEGORY"
+实际写好双语卡后：
+  python workflow_cli.py prepare-audit --job jobs/VIDEO_ID
+实际复核、填rubric、润色和语义核对后：
+  python workflow_cli.py stamp-language --job jobs/VIDEO_ID
+  python workflow_cli.py check --job jobs/VIDEO_ID
+  python workflow_cli.py build --job jobs/VIDEO_ID --output dist/VIDEO_ID-r001
+不能在真实catalog配置前照抄plan/reserve，更不能通过init --empty掩盖缺库。
+
+4. 审核
+完整解压新生成审核包，用Chrome/Edge打开review.html，修改后“保存到题卡文件”或“导出修改稿”。
+同事可以直接打开examples/ID/review.html查看既有样例；不要把修改覆盖回原用户正式交付目录。
+交付时将reviewer.zip按用户规则命名，并附case骨架；最后核对ZIP完整性、视频哈希与英文题卡一致性。
+人工审核前不启动付费测试。正式平台QC与Gemini流程仍保留在workflow中，须待明确授权和真实配置才运行。

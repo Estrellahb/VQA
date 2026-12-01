@@ -1,0 +1,14 @@
+{
+  "name": "pi-videoqa-answer-audit",
+  "version": "1.6.12",
+  "private": true,
+  "description": "核验视频 QA 题包的格式、视频的英文字幕及题目、答案和证据的正确性",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}

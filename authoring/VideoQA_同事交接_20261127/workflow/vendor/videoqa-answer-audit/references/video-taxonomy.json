@@ -1,0 +1,398 @@
+[
+  {
+    "value": "Daily Life",
+    "label": "日常生活",
+    "subcategories": [
+      {
+        "value": "Camping",
+        "label": "露营",
+        "definition": "记录搭建营地、帐篷使用、野外过夜及营地生活；重点是露营活动本身。"
+      },
+      {
+        "value": "Cooking",
+        "label": "烹饪",
+        "definition": "展示食材处理、烹调、烘焙和成品制作过程；以制作方法或过程为主。"
+      },
+      {
+        "value": "DIY & Crafts",
+        "label": "DIY与手工",
+        "definition": "手工制作、修补或改造小型物件，强调材料处理与操作过程；房屋空间改造归家居改造。"
+      },
+      {
+        "value": "Daily Vlogs",
+        "label": "日常Vlog",
+        "definition": "围绕个人日常经历记录生活片段；家庭关系或特定专项内容不占主导。"
+      },
+      {
+        "value": "Family Vlogs",
+        "label": "家庭Vlog",
+        "definition": "以家庭成员共同生活、亲子互动及家庭活动为主要叙事对象的生活记录。"
+      },
+      {
+        "value": "Fashion",
+        "label": "时尚",
+        "definition": "介绍服装、穿搭、配饰与风格趋势；重点是穿着搭配，而非护肤或化妆步骤。"
+      },
+      {
+        "value": "Home Improvement",
+        "label": "家居改造",
+        "definition": "展示住宅装修、家居安装维修、收纳和空间改造，重点是居住环境的改善。"
+      },
+      {
+        "value": "Nutrition & Health",
+        "label": "营养与健康",
+        "definition": "介绍饮食营养、健康习惯、身体保健与健康生活方式；烹饪过程或运动训练占主导时归对应专项。"
+      },
+      {
+        "value": "Painting & Photography",
+        "label": "绘画与摄影",
+        "definition": "展示绘画创作、摄影拍摄、作品或创作者体验；系统分步教授绘画技法归绘画教程。"
+      },
+      {
+        "value": "Pranks",
+        "label": "恶作剧",
+        "definition": "以设计恶作剧、整蛊情境及被整蛊者的反应为主要内容，通常以娱乐效果为目标。"
+      },
+      {
+        "value": "Skincare & Makeup",
+        "label": "护肤与化妆",
+        "definition": "介绍护肤流程、化妆技法、美妆产品使用及效果；服装搭配归时尚。"
+      },
+      {
+        "value": "Travel",
+        "label": "旅行",
+        "definition": "围绕目的地、路线、景点和旅途体验展开；以旅行探索为主，区别于一般日常记录。"
+      },
+      {
+        "value": "Unboxing Videos",
+        "label": "开箱",
+        "definition": "以打开包装、展示随附物品及首次上手为核心；长期性能评估占主导时归相应测评类别。"
+      }
+    ],
+    "definition": "以个人或家庭生活、消费体验及生活技能实践为主要内容的视频。"
+  },
+  {
+    "value": "Tech & Science",
+    "label": "科技与科学",
+    "subcategories": [
+      {
+        "value": "Academic Lectures",
+        "label": "学术讲座",
+        "definition": "具有课堂、学术报告或研讨课组织形式的系统讲授；以完整授课结构为主要特征。"
+      },
+      {
+        "value": "Artificial Intelligence",
+        "label": "人工智能",
+        "definition": "解释或演示机器学习、人工智能模型及应用，包括能力、方法和使用场景。"
+      },
+      {
+        "value": "Astronomy",
+        "label": "天文学",
+        "definition": "解释天体、宇宙结构、天文现象与观测；具体航天器任务执行归太空任务。"
+      },
+      {
+        "value": "Auto",
+        "label": "汽车",
+        "definition": "介绍真实汽车的结构、功能、驾驶体验、维护或测评；以竞速赛事为主时归赛车运动。"
+      },
+      {
+        "value": "Biology",
+        "label": "生物学",
+        "definition": "解释生命体、细胞、遗传、生态和生物过程，或展示相关观察与实验。"
+      },
+      {
+        "value": "Chemistry",
+        "label": "化学",
+        "definition": "解释物质组成、性质、反应与化学实验；重点是化学机制和变化。"
+      },
+      {
+        "value": "Climate Change",
+        "label": "气候变化",
+        "definition": "解释气候长期变化、成因、影响、观测与应对；普通天气播报不按此类归入。"
+      },
+      {
+        "value": "Engineering Projects",
+        "label": "工程项目",
+        "definition": "展示工程装置、系统或原型的设计、搭建、测试与迭代，重点是工程实现过程。"
+      },
+      {
+        "value": "Physics",
+        "label": "物理学",
+        "definition": "解释力学、光学、电磁、热学等物理规律及相关实验；重点是物理机制。"
+      },
+      {
+        "value": "Science Explainers",
+        "label": "科学讲解",
+        "definition": "以通俗方式解释跨学科或综合科学问题；可明确归入某个已列学科时优先该学科。"
+      },
+      {
+        "value": "Software",
+        "label": "软件",
+        "definition": "展示软件操作、功能配置、编程工具或数字工作流程；重点是软件使用与实现。"
+      },
+      {
+        "value": "Space Missions",
+        "label": "太空任务",
+        "definition": "记录或讲解火箭发射、卫星、探测器、载人航天等具体任务及其执行过程。"
+      },
+      {
+        "value": "Tech Reviews",
+        "label": "科技测评",
+        "definition": "围绕数码或科技产品进行功能、性能和使用体验评估或比较；单纯开箱归开箱。"
+      }
+    ],
+    "definition": "以科学知识、技术原理、工程实践或科技产品和工具为主要内容的视频。"
+  },
+  {
+    "value": "Music",
+    "label": "音乐",
+    "subcategories": [
+      {
+        "value": "Covers",
+        "label": "翻唱／翻奏（Covers）",
+        "definition": "演唱或演奏已有音乐作品，重点是重新表演和个人演绎；对录音素材重新混编归混音。"
+      },
+      {
+        "value": "Music Videos",
+        "label": "音乐视频",
+        "definition": "以呈现音乐作品为主的MV、现场演出或演奏录像；非以教学或改编过程为主。"
+      },
+      {
+        "value": "Remixes",
+        "label": "混音",
+        "definition": "利用既有音乐录音或音轨重新编排、混合、采样或制作新版本，重点是音乐再加工。"
+      },
+      {
+        "value": "Walkthroughs",
+        "label": "音乐过程讲解（Walkthroughs）",
+        "definition": "按步骤讲解音乐演奏、练习或制作流程，突出过程示范与操作说明；纯表演归音乐视频。",
+        "definition_note": "该边界为本项目约定；WorldSense公开样本存在交叉，不能将此释义视为官方逐项定义。"
+      }
+    ],
+    "definition": "以音乐作品、演唱演奏、音乐改编或音乐制作教学为主要内容的视频。"
+  },
+  {
+    "value": "Sports",
+    "label": "体育",
+    "subcategories": [
+      {
+        "value": "Basketball",
+        "label": "篮球",
+        "definition": "真实篮球的比赛、训练、技术演示及赛事解说；电子游戏中的篮球归体育游戏。"
+      },
+      {
+        "value": "Bowling Ball",
+        "label": "保龄球",
+        "definition": "真实保龄球的投球、比赛、训练、器材运用和技术讲解。"
+      },
+      {
+        "value": "Boxing",
+        "label": "拳击",
+        "definition": "真实拳击比赛、拳击训练与技战术讲解；其他格斗项目归其他体育。"
+      },
+      {
+        "value": "Fishing",
+        "label": "钓鱼",
+        "definition": "展示垂钓活动、钓法、钓具使用、寻鱼和捕鱼成果，重点是垂钓实践。"
+      },
+      {
+        "value": "Fitness",
+        "label": "健身",
+        "definition": "以提升体能、力量、耐力或身体素质为目的的训练、动作示范和健身指导。"
+      },
+      {
+        "value": "Football",
+        "label": "美式橄榄球（Football）",
+        "definition": "本项目约定用于美式橄榄球的比赛、训练、战术和解说；英式足球归Soccer。",
+        "definition_note": "该边界为本项目约定；WorldSense公开样本存在交叉，不能将此释义视为官方逐项定义。"
+      },
+      {
+        "value": "Hiking",
+        "label": "徒步",
+        "definition": "以步行穿越自然路线、山地或野外环境为主要活动；以营地住宿为主时归露营。"
+      },
+      {
+        "value": "Motorsport",
+        "label": "机动车竞速（Motorsport）",
+        "definition": "本项目约定用于汽车、摩托车等机动车的竞速比赛、赛道训练及赛事解说。",
+        "definition_note": "该边界为本项目约定；WorldSense公开样本存在交叉，不能将此释义视为官方逐项定义。"
+      },
+      {
+        "value": "Other Sports",
+        "label": "其他体育",
+        "definition": "真实体育中未被其他已列体育子类覆盖的专项，如网球、排球、滑雪或非拳击格斗。"
+      },
+      {
+        "value": "Racing",
+        "label": "非机动车竞速（Racing）",
+        "definition": "本项目约定用于未单列专项的人力或动物驱动速度竞赛，如跑步、骑行和赛马；机动车归Motorsport。",
+        "definition_note": "该边界为本项目约定；WorldSense公开样本存在交叉，不能将此释义视为官方逐项定义。"
+      },
+      {
+        "value": "Soccer",
+        "label": "足球（Soccer）",
+        "definition": "本项目约定用于英式足球的比赛、训练、战术和解说；美式橄榄球归Football。",
+        "definition_note": "该边界为本项目约定；WorldSense公开样本存在交叉，不能将此释义视为官方逐项定义。"
+      },
+      {
+        "value": "swimming",
+        "label": "游泳",
+        "definition": "真实游泳的训练、泳姿示范、竞赛和技术讲解；其他水上运动归其他体育。"
+      }
+    ],
+    "definition": "以真实体育运动、训练、比赛、赛事分析或户外运动实践为主要内容的视频。"
+  },
+  {
+    "value": "Film & TV",
+    "label": "影视",
+    "subcategories": [
+      {
+        "value": "Documentaries",
+        "label": "纪录片",
+        "definition": "通过真实影像、资料和讲述呈现事实性主题或事件；聚焦单一人物或组织画像时归纪录专题。"
+      },
+      {
+        "value": "Documentary Profiles",
+        "label": "纪录专题（Documentary Profiles）",
+        "definition": "以特定人物、群体或组织为中心，介绍其经历、特点、活动与背景的纪实专题。"
+      },
+      {
+        "value": "Event Livestreams",
+        "label": "活动直播",
+        "definition": "以现场连续转播、直播或直播回放形式记录活动；内容以现场进程为主。"
+      },
+      {
+        "value": "Film Trailers",
+        "label": "电影预告",
+        "definition": "为影视作品宣传而剪辑的预告、先导片或片花，重点是介绍或吸引观看正式作品。"
+      },
+      {
+        "value": "Movie Reviews",
+        "label": "影评",
+        "definition": "分析、评价或解读电影作品的情节、表演、风格与制作；以评论为主而非作品片段本身。"
+      },
+      {
+        "value": "Short Films",
+        "label": "短片",
+        "definition": "以完整短篇故事或创意表达为主体的短片作品；预告或事实性纪录专题归对应类别。"
+      },
+      {
+        "value": "World News",
+        "label": "国际新闻",
+        "definition": "以报道当前公共事件及事实进展为主的新闻节目；观点论证占主导时归社论或政治评论。"
+      }
+    ],
+    "definition": "以影视作品、非虚构纪实节目、新闻报道或活动转播为主要内容的视频。"
+  },
+  {
+    "value": "Culture & Politics",
+    "label": "文化与政治",
+    "subcategories": [
+      {
+        "value": "Art Exhibitions",
+        "label": "艺术展览",
+        "definition": "介绍或记录艺术展览、展陈、展品及策展内容，重点是展览与作品展示。"
+      },
+      {
+        "value": "Book Reviews",
+        "label": "书评",
+        "definition": "介绍、评价或解读书籍的内容、写作与阅读体验；以书籍为主要评论对象。"
+      },
+      {
+        "value": "Celebrity Interviews",
+        "label": "名人访谈",
+        "definition": "以问答访谈形式围绕公众人物的经历、观点或作品展开；单向人物纪实归纪录专题。"
+      },
+      {
+        "value": "Cultural Explainers",
+        "label": "文化讲解",
+        "definition": "解释文化习俗、传统、符号、艺术流派或文化现象的背景及含义。"
+      },
+      {
+        "value": "Drawing Tutorials",
+        "label": "绘画教程",
+        "definition": "以教会绘画技能为目的，分步讲授构图、线条、色彩或数字绘画操作。"
+      },
+      {
+        "value": "Editorials",
+        "label": "社论",
+        "definition": "围绕公共事件或议题提出明确立场并展开论证的社论式评论；重点是观点与主张。"
+      },
+      {
+        "value": "Historical Analysis",
+        "label": "历史分析",
+        "definition": "利用史料和叙述分析历史事件、人物、演变及因果关系；重点是历史解释。"
+      },
+      {
+        "value": "Politics",
+        "label": "政治",
+        "definition": "以政治制度、政府行为、政策、选举及国际政治关系为核心的讲解或分析。"
+      },
+      {
+        "value": "Social Commentary",
+        "label": "社会评论",
+        "definition": "围绕社会生活、群体现象、价值观或公共文化问题发表观察和评论；政策制度分析归政治。"
+      }
+    ],
+    "definition": "以文化艺术、历史、政治公共事务及社会议题的讲解、访谈或评论为主要内容的视频。"
+  },
+  {
+    "value": "Performance",
+    "label": "表演",
+    "subcategories": [
+      {
+        "value": "Parodies",
+        "label": "戏仿",
+        "definition": "通过模仿已有作品、人物或固定风格并进行夸张改写来制造幽默或讽刺。"
+      },
+      {
+        "value": "Sketches",
+        "label": "喜剧小品",
+        "definition": "由人物扮演和情境表演构成的短篇喜剧；区别于单人面向观众讲笑话的单口喜剧。"
+      },
+      {
+        "value": "Stand-up",
+        "label": "单口喜剧",
+        "definition": "表演者主要以面向观众的口头段子、观察和即兴互动进行喜剧表演。"
+      },
+      {
+        "value": "Storytime",
+        "label": "故事讲述",
+        "definition": "以口头讲述个人经历、见闻或故事为主体，重点是事件叙事与情节展开。"
+      },
+      {
+        "value": "Talks",
+        "label": "演讲／谈话",
+        "definition": "以演讲、主题分享或谈话传达观点、经验和知识；以主题阐述为主而非喜剧或故事情节。"
+      }
+    ],
+    "definition": "以面向观众的喜剧、模仿、讲故事或主题演说为主要呈现形式的视频。"
+  },
+  {
+    "value": "Games",
+    "label": "游戏",
+    "subcategories": [
+      {
+        "value": "Casual Game",
+        "label": "休闲游戏",
+        "definition": "展示休闲、益智、轻度模拟等电子游戏的游玩、技巧或解说，重点是轻量玩法与操作。"
+      },
+      {
+        "value": "FPS Game",
+        "label": "第一人称射击游戏",
+        "definition": "以第一人称视角射击为核心玩法的电子游戏实况、攻略、技巧或解说。"
+      },
+      {
+        "value": "Role Playing Game",
+        "label": "角色扮演游戏",
+        "definition": "以角色成长、任务、剧情及装备能力发展为核心的角色扮演游戏实况或攻略。"
+      },
+      {
+        "value": "Sports Game",
+        "label": "体育游戏",
+        "definition": "模拟现实体育或竞速项目的电子游戏实况、攻略和解说；真实赛事归体育。"
+      }
+    ],
+    "definition": "以电子游戏或数字游戏的游玩、演示、攻略与解说为主要内容的视频；真实体育赛事归体育。"
+  }
+]

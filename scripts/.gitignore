@@ -1,0 +1,5 @@
+.gdrive_token.json
+*.tar.gz
+*.tar.zst
+*.zip
+.*.tmp

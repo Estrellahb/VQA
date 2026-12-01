@@ -1,0 +1,6 @@
+此目录尚未连接同事的新共享库。
+不得因当前目录未带 catalog.sqlite 就宣称项目是空库。
+history/catalog.snapshot.sqlite 是原工作区有限计划库的一致性快照，不是完整生产总库，也不是当前任务锁。
+沿用同一项目时先确认共享库/负责人，按 sourcing/README.md 同步或使用团队指定 catalog。
+确属独立的新项目且用户明确说明无历史资料时，才可以执行 init --empty。
+不要将历史 process、claims、监听器或原机器路径直接用于调度。

@@ -1,0 +1,65 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local environment overrides
+.env
+.env.local
+.env.local.*
+*.bak.*
+.vqa_inbox_upload_token
+.gdrive_token.json
+client_secret*.json
+
+# Runtime state, databases, locks, logs, PIDs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.lock
+!uv.lock
+*.log
+*.pid
+dashboard/logs/
+dashboard/eval_config.json
+dashboard/worker_runtime.json
+dashboard/pi_recheck_state.json
+feishu_bridge/logs/
+
+# Operational data, media, archives, registries
+deliveries/
+delivery_receipts/
+delivery_runs/
+general_uploads/
+completed_questions/
+daily_bundles/
+feishu_downloads/
+astra_qc/
+.trash/
+*.csv
+*.zip
+*.tar.gz
+*.tar.zst
+*.7z
+*.rar
+*.mp4
+*.mkv
+*.mov
+*.webm
+
+# Workflow runtime directories
+VideoQA_Validation_Workflow/inbox/*
+!VideoQA_Validation_Workflow/inbox/.keep
+VideoQA_Validation_Workflow/jobs/*
+!VideoQA_Validation_Workflow/jobs/.keep
+VideoQA_Validation_Workflow/results/*
+!VideoQA_Validation_Workflow/results/.keep
+VideoQA_Validation_Workflow/ready/*
+!VideoQA_Validation_Workflow/ready/.keep
+VideoQA_Validation_Workflow/.validation.lock

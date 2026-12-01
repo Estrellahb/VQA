@@ -1,0 +1,24 @@
+FFmpeg 9.0.2
+
+Copyright the FFmpeg developers. The media helpers use FFmpeg and FFprobe as
+standalone executables. The binaries use the LGPL 2.1-or-later configuration.
+FFmpeg-LICENSE.md and FFmpeg-COPYING.LGPLv2.1 reproduce the upstream notices.
+
+The exact, unmodified source release, including all source-level licenses,
+is bundled as ffmpeg-9.0.2.tar.xz.
+
+Upstream source
+https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+
+Source archive SHA-256
+8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e
+
+The build recipe is ../scripts/build_ffmpeg.py. It checks the archive digest
+and compiles the FFmpeg libraries and commands locally using Python 3.9+,
+a system C compiler and GNU Make. The bundled Apple Silicon commands target
+macOS 13+ and link to system libraries. Linux x86_64 and aarch64 use
+standalone static binaries. The release build uses Zig 0.13.0 with musl on
+both architectures. See linux-runtime-sources-zig-0.13.0.tar.gz for the
+matching C/C++ runtime sources and license notices. The codec configuration uses native
+FFmpeg components, including H.264, HEVC, VP8, VP9, AAC, MJPEG and PCM.
+The list of enabled components and compile flags is in the build recipe.

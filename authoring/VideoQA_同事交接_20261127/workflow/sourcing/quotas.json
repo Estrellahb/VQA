@@ -1,0 +1,128 @@
+{
+  "source": "Supplier HTML v1.1.1 taxonomy; user quota screenshot",
+  "categories": [
+    {
+      "value": "Daily Life",
+      "label": "日常生活",
+      "count": 209,
+      "subcategories": [
+        "Camping",
+        "Cooking",
+        "DIY & Crafts",
+        "Daily Vlogs",
+        "Family Vlogs",
+        "Fashion",
+        "Home Improvement",
+        "Nutrition & Health",
+        "Painting & Photography",
+        "Pranks",
+        "Skincare & Makeup",
+        "Travel",
+        "Unboxing Videos"
+      ]
+    },
+    {
+      "value": "Tech & Science",
+      "label": "科技与科学",
+      "count": 150,
+      "subcategories": [
+        "Academic Lectures",
+        "Artificial Intelligence",
+        "Astronomy",
+        "Auto",
+        "Biology",
+        "Chemistry",
+        "Climate Change",
+        "Engineering Projects",
+        "Physics",
+        "Science Explainers",
+        "Software",
+        "Space Missions",
+        "Tech Reviews"
+      ]
+    },
+    {
+      "value": "Music",
+      "label": "音乐",
+      "count": 146,
+      "subcategories": [
+        "Covers",
+        "Music Videos",
+        "Remixes",
+        "Walkthroughs"
+      ]
+    },
+    {
+      "value": "Sports",
+      "label": "体育",
+      "count": 127,
+      "subcategories": [
+        "Basketball",
+        "Bowling Ball",
+        "Boxing",
+        "Fishing",
+        "Fitness",
+        "Football",
+        "Hiking",
+        "Motorsport",
+        "Other Sports",
+        "Racing",
+        "Soccer",
+        "swimming"
+      ]
+    },
+    {
+      "value": "Film & TV",
+      "label": "影视",
+      "count": 116,
+      "subcategories": [
+        "Documentaries",
+        "Documentary Profiles",
+        "Event Livestreams",
+        "Film Trailers",
+        "Movie Reviews",
+        "Short Films",
+        "World News"
+      ]
+    },
+    {
+      "value": "Culture & Politics",
+      "label": "文化与政治",
+      "count": 100,
+      "subcategories": [
+        "Art Exhibitions",
+        "Book Reviews",
+        "Celebrity Interviews",
+        "Cultural Explainers",
+        "Drawing Tutorials",
+        "Editorials",
+        "Historical Analysis",
+        "Politics",
+        "Social Commentary"
+      ]
+    },
+    {
+      "value": "Performance",
+      "label": "表演",
+      "count": 87,
+      "subcategories": [
+        "Parodies",
+        "Sketches",
+        "Stand-up",
+        "Storytime",
+        "Talks"
+      ]
+    },
+    {
+      "value": "Games",
+      "label": "游戏",
+      "count": 65,
+      "subcategories": [
+        "Casual Game",
+        "FPS Game",
+        "Role Playing Game",
+        "Sports Game"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "高难度视频 QA"
+  short_description: "设计十道真实求解题，覆盖三类题型，完成双语润色、证据审核与模型验收"
+  default_prompt: "使用 $video-qa-hard-temporal 完成一个视频的十道双语高难题，排除描述性任务，明确三类题型，逐题润色并复核语义后提交审核。"

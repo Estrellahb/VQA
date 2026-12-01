@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="panel-token" content="__PANEL_TOKEN__">
+<title>VideoQA 验收控制台</title><link rel="stylesheet" href="/panel.css"><script defer src="/panel.js"></script>
+</head>
+<body>
+<header><div class="brand"><span class="mark">▶</span><div><small>VIDEOQA</small><h1>验收控制台</h1></div></div><div class="actions"><span id="system" class="pill">连接中</span><button id="workersButton" disabled>题目并发</button><button id="probeNeon" disabled>测试 Neon</button><button id="settings">网关配置</button><button id="ready">打开成品目录 ↗</button></div></header>
+<main>
+<section class="intro"><div><div class="eyebrow">本机工作台</div><h2>视频评估</h2><p>选择返修题包，运行 Gemini 验证并生成验收 ZIP。</p></div><div class="metrics"><div><strong id="zipCount">0</strong><small>目录内题包</small></div><div><strong id="readyCount">0</strong><small>已归档评估</small></div></div></section>
+<div class="workspace">
+<section class="card">
+<div class="cardHead"><h3>待审核题包</h3><label class="selectAll"><input type="checkbox" id="all"> 全选</label></div>
+<form id="directory"><input id="folder" aria-label="待审核目录" placeholder="待审核目录" required><button type="button" id="choose">选择目录</button><button type="submit">读取</button></form>
+<div id="files" class="files"></div>
+<div class="cardFoot"><label><input id="confirmBatch" type="checkbox"> 已核对所选包中的 QC 报告与返修版一致</label><button class="primary" id="start">开始评估</button></div>
+</section>
+<section class="console">
+<div class="consoleHead"><div><span class="dot"></span><b>运行终端</b><small id="queue"></small></div><label><input type="checkbox" id="tail" checked> 自动滚动</label></div>
+<div id="activeStops" class="activeStops" hidden></div>
+<div id="terminal" role="log" tabindex="0"></div>
+</section>
+</div>
+<section class="card jobs"><div class="cardHead"><h3>运行记录</h3><span id="jobCount" class="muted"></span></div><div id="jobs"></div></section>
+</main>
+<div id="toast" role="status" hidden></div>
+<dialog id="workersDialog"><form id="workersForm">
+<div class="dialogHead"><h3>并发设置</h3><button type="button" data-close="workersDialog">关闭</button></div>
+<label>同时运行的视频数<input id="videoWorkersInput" type="number" min="1" max="3" step="1" required></label>
+<label>每个视频同时处理的作答实例数<input id="workersInput" type="number" min="1" max="16" step="1" required></label>
+<p class="muted">保存后用于新准备的任务。已准备的任务沿用其原有设置。</p>
+<div class="dialogFoot"><button class="primary">保存</button></div>
+</form></dialog>
+<dialog id="config"><form id="configForm"><div class="dialogHead"><div><small>连接设置</small><h3>Gemini 网关</h3></div><button type="button" data-close="config">关闭</button></div>
+<button type="button" id="preset">填入团队网关</button>
+<div id="urls"></div>
+<label>Judge 服务地址<input name="judge" type="url" required></label>
+<div class="keys"><label>Judge 旧网关 API Key<input type="password" name="GEMINI_API_KEY" autocomplete="off" placeholder="用于 Judge 和 Carbon"></label><label>团队网关 API Key<input type="password" name="NEON_API_KEY" autocomplete="off" placeholder="用于 Argon / Neon"></label></div>
+<p class="muted">密钥本次启动有效。留空保留当前会话中的密钥。</p><div class="dialogFoot"><button class="primary">应用配置</button></div></form></dialog>
+<dialog id="review"><form id="reviewForm"><div class="dialogHead"><div><small>验收材料</small><h3 id="reviewName"></h3></div><button type="button" data-close="review">关闭</button></div>
+<label>原始 QC 报告<div class="pathRow"><input name="report" placeholder="已有报告可留空"><button type="button" data-pick="report">选择文件</button></div></label>
+<label><input type="checkbox" name="confirmed"> 已确认是平台原始报告，且对应此版题包</label>
+<label>已填写的复核表<div class="pathRow"><input name="decisions" placeholder="无评分变更可留空"><button type="button" data-pick="decisions">选择文件</button></div></label>
+<label>实际审核员姓名<input name="reviewer" autocomplete="off"></label>
+<div class="dialogFoot"><button type="button" id="openReview">打开待复核表</button><button class="primary">保存并检查打包</button></div></form></dialog>
+</body></html>

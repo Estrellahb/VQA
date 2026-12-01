@@ -1,0 +1,8 @@
+.env.local
+__pycache__/
+inbox/*
+jobs/*
+ready/*
+.validation.lock
+
+results/*

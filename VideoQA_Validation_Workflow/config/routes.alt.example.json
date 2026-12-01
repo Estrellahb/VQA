@@ -1,0 +1,5 @@
+{
+  "gemini-4-argon": {"base_url":"https://api.example.invalid","protocol":"gemini_native","key_env":"GEMINI_API_KEY","max_request_bytes":67108864},
+  "gemini-4-carbon": {"base_url":"https://api.example.invalid","protocol":"gemini_native","key_env":"GEMINI_API_KEY","max_request_bytes":67108864},
+  "gemini-4-neon": {"base_url":"https://alt-gateway.example.invalid","protocol":"openai_chat","key_env":"ALT_GATEWAY_API_KEY","max_request_bytes":10485760}
+}

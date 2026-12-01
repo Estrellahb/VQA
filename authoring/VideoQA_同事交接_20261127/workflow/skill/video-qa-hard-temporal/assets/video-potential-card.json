@@ -1,0 +1,61 @@
+{
+  "video_id": null,
+  "source": {
+    "page_url": null,
+    "download_url": null,
+    "license": null,
+    "license_verified": false
+  },
+  "media": {
+    "path": null,
+    "sha256": null,
+    "duration_sec": null,
+    "width": null,
+    "height": null,
+    "short_edge": null,
+    "decode_checked": false
+  },
+  "eligibility": {
+    "duration": {
+      "status": "pending",
+      "evidence": null
+    },
+    "resolution": {
+      "status": "pending",
+      "evidence": null
+    },
+    "english_audio": {
+      "status": "pending",
+      "evidence": null
+    },
+    "subtitles": {
+      "status": "pending",
+      "evidence": null
+    },
+    "watermark": {
+      "status": "pending",
+      "evidence": null
+    },
+    "content_boundaries": {
+      "status": "pending",
+      "evidence": null
+    }
+  },
+  "observation": {
+    "method": null,
+    "covered_intervals": [],
+    "gaps": []
+  },
+  "entities": [],
+  "event_log": [],
+  "process_structures": [],
+  "candidate_question_targets": [],
+  "diversity": {
+    "capabilities": [],
+    "stages": [],
+    "forms": []
+  },
+  "shortcuts": [],
+  "decision": "needs_more_observation",
+  "reason": null
+}

@@ -1,0 +1,7 @@
+{
+  "max_workers": 4,
+  "max_total_workflows": 6,
+  "ffmpeg_threads": 2,
+  "gemini_global_concurrency": 8,
+  "gemini_process_concurrency": 4
+}

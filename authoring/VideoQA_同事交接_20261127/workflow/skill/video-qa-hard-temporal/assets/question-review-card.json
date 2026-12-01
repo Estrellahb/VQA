@@ -1,0 +1,28 @@
+{
+  "video_id": null,
+  "reviewer_type": "pending",
+  "questions": [
+    {
+      "question_id": null,
+      "quality_check": {
+        "pattern": null,
+        "covered_ids": [],
+        "passed": [],
+        "issues": [],
+        "basis": null
+      },
+      "answer_rubric": {
+        "required_claims": []
+      },
+      "instances": []
+    }
+  ],
+  "language_review": {
+    "covered_ids": [],
+    "editor": null,
+    "semantic_reviewer": null,
+    "all_en_zh_checked": false,
+    "verdict": "pending",
+    "unresolved_issues": []
+  }
+}

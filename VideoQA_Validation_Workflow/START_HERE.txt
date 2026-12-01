@@ -1,0 +1,115 @@
+图形面板使用方法见同目录「打开面板.txt」。以下为工作流输入规格与命令行用法。
+
+VideoQA · 人工返修后的验证与提交工作流
+
+当前默认评估与落库
+三模型各完成前两轮。只要至少一个模型两轮均有有效自动判错的题，视频判定通过。
+三模型的前两轮都完整后，脚本自动将评估判定、逐题请求响应、Judge 尝试、复核表和历史记录打包到 results/。
+技术错误不算错题，两轮未收齐时继续补缺项。归档不需要等待人工复核或 QC；用于平台正式提交的 ready/ 仍用其单独要求。
+
+最快的使用方式
+1. 在 Codex 中打开整个 VideoQA_Validation_Workflow 文件夹。
+2. 把审核员返还的 ZIP 放入 inbox。首次尝试只放一个 ZIP。
+3. 对 Codex 说：
+   “请按 AGENTS.md 处理 inbox 中的返修包，执行 Gemini validation 和最终封装。
+    先检查输入与接口配置，沿用人工保存的最新题目。完成后给我 ready 中的可提交 ZIP。”
+4. 模型可用、题卡/判分规范一致、争议已复核且同版原始 QC 报告确认后，结果出现在 ready。
+   任何一步未满足，jobs 中保留进度及明确原因；不会冒充已完成。
+
+这是独立工作流文件夹，不需要原项目或旧聊天记录。不含视频、真实成绩或密钥。
+软件要求：Python 3.11 或更新、ffmpeg、ffprobe（需能从命令行找到）。Python 部分只用标准库。
+首次使用由 Codex 执行 python3 workflow.py doctor 检查环境。
+
+输入包需要什么
+审核员在 HTML 中“保存到题卡文件”后，把整个解压文件夹重新压缩。
+同一层需要：video.mp4、questions.bilingual.json、questions.json、audit.production.json。
+ZIP 中必须只有一个最终 questions.bilingual.json；备份不能再使用这个相同文件名。
+qc-report.md 可以随包提供，也可以之后通过 finish 补入。同一个 ZIP 只装一个视频版本。
+不要提交只有旧内层题包 ZIP、没有最新题卡的外层目录。
+
+输入如何被采用
+系统核对最新中文/英文题卡的英文内容一致，用保存后的 questions.json 重建内层题包。
+旧嵌套题包、HTML 中未保存的修改、备份都不是本次题目来源。
+audit.production.json 中的标准答案判分规范和语言审核绑定必须对应返修后题卡。
+若返修使它过期，Codex 要先实际核对、修订相应规范；不能只改哈希绕过检查。
+题卡冻结之后再修改，必须创建新版本；已跑成绩不继承。
+
+密钥与接口
+默认：Carbon 和 judge 使用 api.example.invalid 与 GEMINI_API_KEY；Argon、Neon 使用 NEON_API_KEY 与团队网关。默认调度 Argon、Carbon、Neon。团队网关地址：
+http://gateway.example.invalid:18620/v1beta，gemini_native，Authorization: Bearer。
+NEON_API_KEY 独立配置，不能与旧渠道 GEMINI_API_KEY 混用。端口必须是18620。
+启动器会去掉Base URL结尾/v1beta，再拼接一次完整模型路径，不会重复/v1beta。
+2026-11-27 Neon 文本调用实测返回OK；8秒视频输入也已实测返回具体画面回答。完整大视频未测。详见GATEWAY_CHECK.json。
+以后换渠道，改 config/routes.json 对应模型的 base_url、protocol、key_env、max_request_bytes。
+团队HTTP地址显式设置 allow_http:true、auth_mode:bearer；授权只发往这个准确域名与端口，不跟随重定向。
+其他HTTPS渠道保持默认约束。支持 gemini_native 和 openai_chat，当前为Base64视频输入。
+max_request_bytes是本地保护上限，不代表供应商保证支持该体积。
+config/routes.alt.example.json 保留为旧备选示例，不是当前默认。
+其他参数见 config/settings.json；修改只影响尚未冻结的新任务。
+
+不要把密钥写进聊天日志、请求日志或提交 ZIP。
+可用环境变量 GEMINI_API_KEY / NEON_API_KEY（备用 ALT_GATEWAY_API_KEY）；或将 .env.example 复制为 .env.local 并自行填写。
+.env.local 仅供本机使用，不随文件夹分享。启动器只读取这三个密钥变量。
+也可以在本机终端运行 python3 workflow.py start --prompt-key，按提示分别隐藏输入旧渠道和Neon密钥，不写文件。
+单次任务默认最多600次HTTP请求（包含judge）；这是次数上限，不是金额预算。
+准备阶段会列明预期请求数；10题因多时点可能多于10个作答实例。
+
+目录
+inbox/        原始返修 ZIP，不修改
+jobs/任务ID/ received/：解压与重建的最终题包
+             run/：冻结题卡、媒体、实际逐题请求响应、预算、status.html
+             review/：每次导出快照、decisions.csv、scores.xlsx、rollout
+             job.json：当前阶段与输出位置
+ready/        正式完整 case ZIP，只有全部条件满足才写入
+config/       接口与预算配置，不存真实密钥
+
+手动命令（在本文件夹运行）
+python3 workflow.py doctor
+python3 workflow.py start --prepare-only      只接收、检查、冻结，不联网
+python3 workflow.py start                     接收唯一ZIP并启动付费测试
+python3 workflow.py status                    列出任务
+python3 workflow.py status 任务ID             当前状态
+python3 workflow.py resume 任务ID             继续同版任务；不重复已有成功调用
+python3 workflow.py finish 任务ID --decisions 复核表路径 --reviewer 实际审核员姓名
+python3 workflow.py finish 任务ID --qc-report 平台报告路径 --qc-confirmed
+
+start 遇到同一 ZIP 会提示已有任务ID，随后用 resume。若只准备过，也用 resume。
+输入不合规：修正后交新ZIP，创建新任务。不要覆盖冻结source或删除错误记录来强行重跑。
+点击「继续评估」或执行 resume 会显式重试技术失败。已有答案只补判分，失败记录另行归档，沿用原预算。已发出但状态仍未知的作答请求需单独核对。单题网络中断或无效响应会跳过该题并继续其他可运行的题；依赖缺失对话上文的题留到续跑。鉴权、限流或服务不可用时暂缓对应模型或 Judge，本次继续其他可运行的请求。单次网络读取超时为 20 分钟。
+finish 不发模型请求；复核后若还需要更多有效轮次，应继续 resume。
+finish 每次保存一个复核/评分快照；仅三模型正式状态通过并确认原始QC后才生成ready ZIP。
+
+人工复核
+自动判错/不确定不能直接作为最终0分。decisions.csv 显示题干、标准答案、模型回答、自动建议。
+审核员填写 verdict（correct/incorrect/uncertain/invalid_reference）、reason、evidence。
+evidence 取：充分、部分支持、不支持、未提供、待评价。其余身份及题目列不要改。
+不能让模型冒充审核员填写 human 决定。模型协助建议与实际人工裁决要区分。
+同版 qc-report.md 是需求方平台生成的原始正确性质检报告；本工具不会伪造/自动编写它。
+--qc-confirmed 表示你已经核对报告是原始平台报告，且对应本次最终题包。
+
+验收口径
+每模型最多5轮；每轮完成全部作答实例，全部答对才算该轮成功。
+调度按模型逐轮推进。先补齐前面轮次的技术缺口，已有两个完整未全对轮就停止新增请求。正式判定仍按冻结规则并完成必要复核。
+三模型分别达到最多3/5全对轮的难度条件；API失败不计答错。
+普通题独立请求；对话使用同模型同轮实际前文；多时点只发截至该时刻的视频前缀。
+模型名称一律按请求名归档；原始 response 完整保留，不改写返回字段。
+ready 内最终外层 ZIP：一个两文件题包ZIP + qc-report.md + rollout/视频ID/。
+rollout 包含同版 questions.json、scores.xlsx、各模型各轮每实例的 request.json/response.json。
+
+本地测试说明
+验证代码附带离线自动测试，使用模拟网络，验证流程不代表真实模型验收已通过。
+python3 -m unittest discover -s validation -p 'test_*.py' -q
+执行中的jobs含绝对路径版本绑定，开始任务后不要移动该工作流目录。空工作流可以自由搬家。
+
+大视频传输修正（2026-11-27）：Neon路由use_proxy:false，绕过本机环境代理，只直连已配置的团队网关。两个demo完整视频的首题已实际返回，后续补测按冻结脚本执行。旧渠道及judge保持原代理行为。
+
+本次实测后的补充：Neon大请求约55MB被413拒绝，约32MB请求已成功。当前路由设保守32MiB请求体上限（不是供应商公布上限）。准备阶段计入Base64膨胀与文本余量；超限时需要核验质量后压缩，不能把413算答错。
+评分接口临时失败但视频答案已保存时，可由操作员检查后使用 validation/reconcile_judge.py 明确授权一次仅补评分，并留下预算追加与原因；不能重复发已有视频答案。重复失败仍须单独调查。
+
+评分链路修正：默认服务/评分设置default_use_proxy:false，同一旧渠道直连；gpt-4.1三次小请求成功。解析器支持完整JSON外包Markdown代码块，原始响应仍完整保存；可离线恢复既有评分，不重发视频。
+
+追加轮次：validation/extend.py --start-round 3 --rounds 3 只跑第三轮，不重复前两轮；需要提供旧计划、同版素材与media-map，完成后仍走run.py。supplement.py --additional-run 可合并互不重叠、同题同媒体的追加轮次，保留各自原计划与逐题绑定。技术错误的一次人工调度重试由reconcile_solver.py留存失败记录，不计答错；不能反复重抽有效答案。
+
+Judge 输出截断、为空或无法解析时，当前 Judge 最多尝试三次，第 4 次用 config/settings.json 的 judge_fallback_model。各次 Judge 调用计入原任务预算，原始响应和模型名逐次保存。有效评分立即采用，网络或网关错误仍按续跑处理。
+
+默认启用 auto_transport。准备阶段按实际路由上限检查原片和各前缀的 Base64 请求体积，只在超限时转码传输副本。副本须通过体积、时间轴、前缀边界、音轨存在性和画面相似度抽样检查，文件与检查结果随运行冻结。源视频与题卡保留原样。

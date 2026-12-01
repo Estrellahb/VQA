@@ -1,0 +1,32 @@
+{
+  "platforms": [
+    "linux-x86_64",
+    "linux-aarch64"
+  ],
+  "linkage": "static musl, baseline CPU targets; no dynamic interpreter or shared-library dependencies",
+  "compiler": {
+    "distribution": "ziglang 0.13.0 / Clang 18.1.6",
+    "package_url": "https://pypi.org/project/ziglang/0.13.0/",
+    "release_build_wheel": "ziglang-0.13.0-py3-none-macosx_12_0_arm64.whl",
+    "wheel_sha256": "5408ad3a6cb342fb4e4e2351a3725adfcae82eaadebe85fdbbdad9c0ac8b1e24"
+  },
+  "runtimeArchive": {
+    "file": "linux-runtime-sources-zig-0.13.0.tar.gz",
+    "sha256": "a0638a0d0209e03d23f4186b3a64ec1d4a1af900fc99a7f94f7eed68bea16d97",
+    "content": "musl C runtime, LLVM libc++/libc++abi/libunwind, Zig compiler runtime, standard-library sources and target headers, including component copyright and license notices"
+  },
+  "sourceArchives": {
+    "ffmpeg-9.0.2.tar.xz": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+    "whisper/whisper-v1.6.2.tar.gz": "da7988072022acc3cfa61b370b3c51baad017f1900c3dc4e68cb276499f66894"
+  },
+  "ffmpegBuild": "python3 scripts/build_ffmpeg.py --linux-arch ARCH --zig /path/to/zig",
+  "whisperBuild": "whisper/provenance.json",
+  "executables": {
+    "bin/linux-x86_64/ffmpeg": "3426e50082ec2fa2448fba5ab71ee54e0d888892016656abbce6fe3eca03571e",
+    "bin/linux-x86_64/ffprobe": "005ea3182da5fe0f9a289ab6382289fdb30fe5a21527177141cdfd4830f66a98",
+    "whisper/whisper-linux-x86_64": "4e39d47928665dc67bc9a5bd91224d5cf00d3e8b143974cef134ac840104742b",
+    "bin/linux-aarch64/ffmpeg": "c61c5db8c0340726d63e068d6e3887956458bb0ba3d9b3d7779b3bfc26b9641f",
+    "bin/linux-aarch64/ffprobe": "c9acfb5c5d397ff3d1fcde4fbaad84bd7138a2bdae38dd0e5d8d3ef0c56b78a8",
+    "whisper/whisper-linux-aarch64": "f0455dcfe3f8f29feb5186e47e1717e87f3abe7fd66aad9a1273c5e95b73a0ec"
+  }
+}

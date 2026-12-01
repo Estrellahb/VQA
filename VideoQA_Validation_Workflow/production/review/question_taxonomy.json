@@ -1,0 +1,180 @@
+[
+  {
+    "value": "L1",
+    "label": "多点信息聚合",
+    "subcategories": [
+      {
+        "value": "Visual Recognition",
+        "label": "视觉识别",
+        "definition": "识别画面中的人物、物体、属性、场景或可读文字；不以比较前后变化为主要考点。"
+      },
+      {
+        "value": "Basic Counting",
+        "label": "基础计数",
+        "definition": "统计目标实体的数量，可跨画面汇总；动作重复次数归入“重复动作计数”。"
+      },
+      {
+        "value": "Numerical Calculation",
+        "label": "数值计算",
+        "definition": "读取画面中给出的数值，完成简单运算、比例计算或大小比较。"
+      },
+      {
+        "value": "Visual Description from Audio",
+        "label": "以声音描述画面",
+        "definition": "用某句话、声响或音乐定位时刻，回答当时画面中出现的内容。"
+      },
+      {
+        "value": "Audio Description from Visuals",
+        "label": "以画面描述声音",
+        "definition": "用某个画面元素或场景定位时刻，回答当时听到的语言、声响或声音属性。"
+      },
+      {
+        "value": "Audiovisual Semantic Consistency",
+        "label": "视听语义一致性",
+        "definition": "判断同时出现的画面与声音在事件含义、情绪或氛围上是否一致。"
+      },
+      {
+        "value": "Joint Reasoning",
+        "label": "联合推理",
+        "definition": "把画面与声音提供的互补信息关联起来作答；仅用其中一种信息不足以确定答案。"
+      }
+    ]
+  },
+  {
+    "value": "L2",
+    "label": "时序理解",
+    "subcategories": [
+      {
+        "value": "Event Ordering",
+        "label": "事件顺序",
+        "definition": "判断多个事件或操作步骤的先后关系，或按实际发生顺序排列它们。"
+      },
+      {
+        "value": "Object Appearance Ordering",
+        "label": "物体出现顺序",
+        "definition": "判断人物或物体进入画面、首次出现或再次出现的时间先后。"
+      },
+      {
+        "value": "Temporal Periodicity",
+        "label": "时间周期性",
+        "definition": "识别事件或动作是否按周期反复发生，并说明重复规律；不只统计总次数。"
+      },
+      {
+        "value": "Entity Attribute Changes",
+        "label": "实体属性变化",
+        "definition": "比较同一实体在不同时刻的颜色、外观、形态或物理状态变化。"
+      },
+      {
+        "value": "Entity Appearance or Disappearance",
+        "label": "实体出现或消失",
+        "definition": "比较前后画面，判断哪些实体进入、离开、出现或不再可见。"
+      },
+      {
+        "value": "Scene Transitions",
+        "label": "场景转换",
+        "definition": "识别地点、背景或镜头所呈现场景的转换，并描述转换前后的差异。"
+      },
+      {
+        "value": "Fine-grained Actions",
+        "label": "细粒度动作",
+        "definition": "借助连续运动细节区分外观相近的具体动作，如不同手势、操作或运动招式。"
+      },
+      {
+        "value": "Motion Attributes and Trajectories",
+        "label": "运动属性与轨迹",
+        "definition": "分析移动方向、速度、幅度或频率变化，以及直行、转弯、绕行等路径形态。"
+      },
+      {
+        "value": "Repeated Action Counting",
+        "label": "重复动作计数",
+        "definition": "沿时间线统计同一动作完成了多少次或多少轮；需区分连续动作与重复循环。"
+      },
+      {
+        "value": "Action Temporal Localization",
+        "label": "动作时间定位",
+        "definition": "确定某动作何时开始、结束或位于哪个事件前后，可用时间或事件参照回答。"
+      },
+      {
+        "value": "Causal Reasoning",
+        "label": "因果推理",
+        "definition": "解释视频中事件为何发生或导致什么后果；原因与结果应由已见内容支持。"
+      },
+      {
+        "value": "Future Event Prediction",
+        "label": "未来事件预测",
+        "definition": "依据题干明确的事件或阶段中的行为与变化趋势，判断随后可能发生什么，并说明预测线索。"
+      }
+    ]
+  },
+  {
+    "value": "L3",
+    "label": "时序复杂推理",
+    "subcategories": [
+      {
+        "value": "Higher-order Narrative Analysis",
+        "label": "高阶叙事解构",
+        "definition": "分析剪辑、多线叙事、视角安排等表达手法，以及它们如何形成悬念、幽默等效果。"
+      },
+      {
+        "value": "Narrative Completion",
+        "label": "叙事补全",
+        "definition": "整合分散线索，推断叙事中未明说的事实或关系，补足理解缺口；不要求自由续写故事。"
+      },
+      {
+        "value": "Plot Twists",
+        "label": "情节转折",
+        "definition": "识别使故事走向发生明显改变的关键事件，并解释其对后续发展的作用。"
+      },
+      {
+        "value": "Symbolism and Metaphor",
+        "label": "象征与隐喻",
+        "definition": "结合故事语境，解释物体、动作或事件所代表的隐含含义。"
+      },
+      {
+        "value": "Counterfactual Reasoning",
+        "label": "反事实",
+        "definition": "明确改变视频中的某个条件后，推断结果会如何改变，并保持场景规则一致。"
+      },
+      {
+        "value": "Counterintuitive Phenomena",
+        "label": "反直觉",
+        "definition": "识别并解释与日常物理直觉冲突的现象或表象，如魔术、视觉错觉或特效。"
+      },
+      {
+        "value": "Entity Persistence Tracking",
+        "label": "实体持续性跟踪",
+        "definition": "实体被遮挡或暂时离开画面时，根据前后过程推断其是否仍存在以及可能的位置。"
+      },
+      {
+        "value": "Spatial Understanding",
+        "label": "空间理解",
+        "definition": "理解三维场景中的相对位置、前后深度、方位、路线或视角关系。"
+      },
+      {
+        "value": "General Skill Learning",
+        "label": "通用技能学习",
+        "definition": "根据视频示范的日常操作，回答步骤、条件、注意点或错误检查等问题。"
+      },
+      {
+        "value": "Professional Knowledge Learning",
+        "label": "专业知识学习",
+        "definition": "根据视频实际讲授的专业概念、规则或方法作答，不能仅靠泛化常识回答。"
+      },
+      {
+        "value": "Group Dynamics",
+        "label": "群体动态",
+        "definition": "分析多人群体中的角色分工、合作、冲突、结盟或主导关系及其变化。"
+      },
+      {
+        "value": "Dyadic Interaction",
+        "label": "双人互动",
+        "definition": "结合两个人的交流和互动过程，分析其关系、立场、相互影响或互动方式。"
+      },
+      {
+        "value": "Individual Social Cognition",
+        "label": "个体社会认知",
+        "definition": "结合行为、表情、语气与情境，推断某个人的意图、情绪、态度或认知状态。"
+      }
+    ]
+  }
+]

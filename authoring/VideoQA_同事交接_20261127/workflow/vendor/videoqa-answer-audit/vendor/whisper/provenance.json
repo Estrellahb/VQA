@@ -1,0 +1,69 @@
+{
+  "source": {
+    "name": "whisper.cpp and ggml",
+    "version": "v1.6.2",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.6.2",
+    "archive_url": "https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/refs/tags/v1.6.2",
+    "license_file": "LICENSE.whisper.cpp"
+  },
+  "model": {
+    "name": "OpenAI Whisper base multilingual, Q5_1 GGML conversion",
+    "download": "https://huggingface.co/ggerganov/whisper.cpp/resolve/f281eb45af861ab5e5297d23694b7d46e090c02c/ggml-base-q5_1.bin",
+    "metadata": "https://huggingface.co/ggerganov/whisper.cpp/blob/f281eb45af861ab5e5297d23694b7d46e090c02c/ggml-base-q5_1.bin",
+    "license_source": "https://github.com/openai/whisper/blob/main/LICENSE",
+    "license_file": "LICENSE.model"
+  },
+  "macos_cli": {
+    "file": "whisper-macos-arm64",
+    "minimum_macos": "12.0",
+    "build": "make -j4 main WHISPER_NO_METAL=1 WHISPER_NO_ACCELERATE=1 MACOSX_DEPLOYMENT_TARGET=12.0",
+    "compiler": "Apple clang 21.0.0",
+    "platform": "Darwin arm64"
+  },
+  "sha256": {
+    "whisper-v1.6.2.tar.gz": "da7988072022acc3cfa61b370b3c51baad017f1900c3dc4e68cb276499f66894",
+    "LICENSE.model": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+    "ggml-base-q5_1.bin": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+    "LICENSE.whisper.cpp": "e562a2ddfaf8280537795ac5ecd34e3012b6582a147ef69ba6a6a5c08c84757d",
+    "whisper-macos-arm64": "790842794e7a6461cfd7aac042add2055dacbdd3e6cde5fa3157a5b044629190",
+    "whisper-linux-x86_64": "4e39d47928665dc67bc9a5bd91224d5cf00d3e8b143974cef134ac840104742b",
+    "whisper-linux-x86_64-avx2": "5fd580089b375134d6651d47afa59d048b28edf8cd9c956241a4b1877b3f5891",
+    "whisper-linux-aarch64": "f0455dcfe3f8f29feb5186e47e1717e87f3abe7fd66aad9a1273c5e95b73a0ec"
+  },
+  "linux_avx2_cli": {
+    "file": "whisper-linux-x86_64-avx2",
+    "compiler": "Zig 0.13.0 (Clang 18.1.6), static musl and libc++",
+    "source": "whisper-v1.6.2.tar.gz",
+    "model": "ggml-base-q5_1.bin (unchanged)",
+    "build_script": "../../scripts/build_whisper_avx2.py",
+    "required_cpu_flags": ["avx", "avx2", "fma", "f16c", "ssse3", "sse4_1", "sse4_2", "pni or sse3"],
+    "fallback": "whisper-linux-x86_64",
+    "runtime_source": "../linux-runtime-sources-zig-0.13.0.tar.gz"
+  },
+  "linux_cli": {
+    "files": [
+      "whisper-linux-x86_64",
+      "whisper-linux-aarch64"
+    ],
+    "compiler": "Zig 0.13.0 (Clang 18.1.6), static musl and libc++",
+    "platforms": [
+      "Linux x86_64 baseline",
+      "Linux aarch64 baseline"
+    ],
+    "source": "whisper-v1.6.2.tar.gz",
+    "build": {
+      "target": "make main, using the upstream link recipe and running its final help smoke test on Linux",
+      "UNAME_S": "Linux",
+      "UNAME_M": "{arch}",
+      "UNAME_P": "{arch}",
+      "CC": "zig cc -target {arch}-linux-musl",
+      "CXX": "zig c++ -target {arch}-linux-musl",
+      "CFLAGS": "-I. -O3 -DNDEBUG -fPIC -D_GNU_SOURCE -D_XOPEN_SOURCE=600 -pthread -std=c11",
+      "CXXFLAGS": "-I. -I./examples -O3 -DNDEBUG -fPIC -D_GNU_SOURCE -D_XOPEN_SOURCE=600 -pthread -std=c++11",
+      "LDFLAGS": "-static -s -pthread",
+      "WHISPER_NO_METAL": "1",
+      "WHISPER_NO_ACCELERATE": "1"
+    },
+    "runtime_source": "../linux-runtime-sources-zig-0.13.0.tar.gz"
+  }
+}

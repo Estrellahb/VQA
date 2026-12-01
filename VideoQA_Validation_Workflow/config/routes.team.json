@@ -1,0 +1,28 @@
+{
+  "gemini-4-argon": {
+    "base_url": "http://gateway.example.invalid:18620/v1beta",
+    "protocol": "gemini_native",
+    "key_env": "NEON_API_KEY",
+    "auth_mode": "bearer",
+    "allow_http": true,
+    "max_request_bytes": 33554432,
+    "use_proxy": false
+  },
+  "gemini-4-carbon": {
+    "base_url": "https://api.example.invalid",
+    "protocol": "gemini_native",
+    "key_env": "GEMINI_API_KEY",
+    "max_request_bytes": 104857600,
+    "allow_http": false,
+    "use_proxy": false
+  },
+  "gemini-4-neon": {
+    "base_url": "http://gateway.example.invalid:18620/v1beta",
+    "protocol": "gemini_native",
+    "key_env": "NEON_API_KEY",
+    "auth_mode": "bearer",
+    "allow_http": true,
+    "max_request_bytes": 33554432,
+    "use_proxy": false
+  }
+}

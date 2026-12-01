@@ -1,0 +1,5 @@
+采用新增独立交接目录的方式整理，没有删除或覆盖原工作包及原交付文件。
+保留：发布清单中的119个工作流文件、额外交接说明、四个完整视频审核样例、有限共享库历史快照。
+未纳入：download.local.conf、local-env.ps1、LOCAL_SETUP.txt、原启动器、浏览器/账号配置、原jobs/dist全量历史、截图与抽帧缓存、ASR缓存和本地Python依赖、活动claims/锁/监听器、旧英文.zip。
+样例不重复携带原外层ZIP/内层case视频副本；正式任务打包能力仍完整保留。
+原release清单以release-manifest.original.json保留；交接目录改动另由根目录HANDOFF_MANIFEST.json记录。

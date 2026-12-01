@@ -1,0 +1,25 @@
+{
+  "base_url": "https://api.example.invalid",
+  "base_url_env": "JUDGE_BASE_URL",
+  "judge_model": "qwen3.8-flash",
+  "workers": 16,
+  "max_inline_mb": 64,
+  "max_requests": 600,
+  "transcode": false,
+  "video_accel": "auto",
+  "default_use_proxy": false,
+  "execution_models": [
+    "gemini-4-neon",
+    "claude-opus-5-5"
+  ],
+  "solver_identity_policy": "strict",
+  "solver_max_output_tokens": 24576,
+  "video_workers": 9,
+  "judge_fallback_model": "gemini-3.7-flash",
+  "result_policy": "two_rounds_any_model",
+  "auto_transport": true,
+  "gemini_fps": "auto",
+  "gemini_fps_auto_threshold_sec": 600,
+  "gemini_fps_short": 1,
+  "gemini_fps_long": 0.5
+}

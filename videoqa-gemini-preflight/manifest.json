@@ -1,0 +1,9 @@
+{
+  "name": "videoqa-gemini-preflight",
+  "version": "1.0.0",
+  "files": {
+    "SKILL.md": "3b3e25ff3f9df59adbb2e59020980d47ecde61fbd96bd064cb10c1b55c2d3c2d",
+    "package.json": "3e1327b329360c9d3594ea2c07be211ffc138e072003d076246c917637785e5b",
+    "scripts/preflight.py": "22f818dae5b05efa73e9c3e60c0eb268afd2c47d8977252dc71e1938204179f7"
+  }
+}
