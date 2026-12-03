@@ -1,0 +1,85 @@
+{
+  "Daily Life": {
+    "Cooking": ["overhead recipe step by step multi stage", "making laminated pastry from scratch", "complex multi pot dinner cooking pov"],
+    "Home Improvement": ["kitchen cabinet installation full build", "diy tiling bathroom process", "installing light fixture wiring step by step"],
+    "Skincare & Makeup": ["colorful smokey eye makeup tutorial detailed", "editorial makeup layering step by step", "cut crease eyeshadow full process"],
+    "Travel": ["solo train transfer navigation pov", "packing and setting up travel gear", "exploring street market full walk pov"],
+    "Nutrition & Health": ["weekly meal prep 5 meals cooking workflow", "portioning macro meal prep kitchen", "posture correction physical therapy drills"],
+    "Painting & Photography": ["oil painting layering process palette to canvas", "watercolor wet on wet landscape full", "studio lighting setup portrait adjustments"],
+    "Pranks": ["harmless office prop prank setup and reaction", "magic trick hidden camera prank", "elaborate harmless setup prank"],
+    "Daily Vlogs": ["organizing entire garage process", "day in life workshop tasks pov"],
+    "Unboxing Videos": ["unboxing assembly and first test", "mechanical keyboard build unboxing", "3d printer unboxing setup calibration"],
+    "DIY & Crafts": ["making handmade leather wallet full process", "woodworking joinery hand tools build", "miniature diorama build from scratch"],
+    "Family Vlogs": ["family building playhouse together", "family baking project kitchen full"],
+    "Fashion": ["tailoring thrift flip sewing process", "sewing jacket pattern to finish", "closet organization multi step"],
+    "Camping": ["solo camping setup tarp fire cooking pov", "winter tent setup stove assembly", "backpacking camp setup full process"]
+  },
+  "Tech & Science": {
+    "Auto": ["brake rotor caliper replacement full diy", "engine rebuild assembly teardown", "car suspension repair step by step", "offroad obstacle course multiple attempts"],
+    "Space Missions": ["nasa svs mission design animation", "spacecraft deployment test chamber", "orbital maneuver visualization nasa"],
+    "Engineering Projects": ["building rc robot prototype testing iterations", "mechanical linkage build test fail fix", "cnc machining multi stage assembly"],
+    "Science Explainers": ["fluid dynamics visual experiment demo", "physical science apparatus demonstration"],
+    "Climate Change": ["climate simulation map layers animation", "glacier retreat satellite timeseries visual", "nasa earth ocean current visualization"],
+    "Artificial Intelligence": ["robotics reinforcement learning live demo", "computer vision real time tracking demo", "autonomous robot obstacle course test"],
+    "Academic Lectures": ["royal institution live science demonstration lecture", "physics lecture live apparatus experiment", "mit classroom live demo experiment"],
+    "Biology": ["microscope slide preparation staining lab", "biology laboratory dissection alternative model demo", "plant growth experiment lab procedure"],
+    "Astronomy": ["telescope collimation alignment full guide", "nasa svs astronomy visualization"],
+    "Chemistry": ["chemistry titration color change lab demo", "chemical reaction bench experiment step by step"],
+    "Software": ["blender procedural shader nodes tutorial", "freecad sketch constraints troubleshooting", "circuit simulator live debugging"],
+    "Physics": ["optics laser prism alignment experiment", "mechanics pendulum apparatus physics lab demo"],
+    "Tech Reviews": ["smartphone teardown comparison side by side", "camera stabilization field test comparison", "laptop thermal stress test teardown"]
+  },
+  "Music": {
+    "Music Videos": ["one take choreography music video", "rube goldberg machine music video", "stop motion music video", "storyline narrative official music video"],
+    "Covers": ["live looping cover multi instrument", "split screen multi instrument band cover", "overhead piano cover complex hands", "marching band drumline choreography"],
+    "Remixes": ["modular synth patching live build", "ableton live sampling chopping workflow", "reaper multi track remix routing"],
+    "Walkthroughs": ["reaper multi output routing setup", "midi velocity drum programming walkthrough", "daw synth preset creation step by step"]
+  },
+  "Sports": {
+    "Boxing": ["boxing mitt work combination drills", "boxing footwork cone agility drills", "technical boxing sparring drills headgear", "heavy bag combo coaching breakdown"],
+    "Football": ["all 22 football tactical play breakdown", "american football route running cone drills"],
+    "Other Sports": ["bouldering climbing multiple route attempts", "curling end full tactical shots", "archery form adjustments target shooting"],
+    "Fishing": ["rigging lures casting and landing fish pov", "fly fishing rig setup multiple casts"],
+    "Motorsport": ["karting onboard full race overtakes", "pit stop tire change sequence"],
+    "Soccer": ["soccer cone dribbling passing drills full", "youth soccer skills progression drill"],
+    "Fitness": ["functional circuit training form corrections", "kettlebell flow progression coaching"],
+    "swimming": ["swimming stroke underwater drill progression", "freestyle flip turn mechanics drill"],
+    "Basketball": ["basketball team motion offense drill wide angle", "basketball footwork cone shooting drills"],
+    "Bowling Ball": ["bowling spare shooting multiple frames", "bowling lane adjustment ball path"],
+    "Hiking": ["river crossing hiking gear setup", "technical trail navigation gear"],
+    "Racing": ["cycling criterium race onboard camera", "bmx track time trial multiple runs"]
+  },
+  "Film & TV": {
+    "Film Trailers": ["extended sneak peek featurette official", "behind the scenes stunt choreography breakdown", "official extended preview clip"],
+    "Short Films": ["award winning narrative short film comedy drama", "pbs short film festival full", "visual storytelling short film"],
+    "Documentaries": ["pbs documentary artisan craft profile", "mini documentary behind the scenes process"],
+    "Documentary Profiles": ["craftsman profile workshop documentary", "musician rehearsal profile documentary pbs"],
+    "Event Livestreams": ["live hardware demo stage presentation", "trade show booth walkthrough live demo"],
+    "Movie Reviews": ["scene staging blocking visual essay", "filmmaking prop continuity breakdown"],
+    "World News": ["in depth visual news report field footage map", "investigative field report logistics walkthrough"]
+  },
+  "Culture & Politics": {
+    "Politics": ["election map visual evolution animated", "parliament voting procedure live footage", "civic infrastructure planning visual analysis"],
+    "Social Commentary": ["urban planning street redesign visual analysis", "public transit architecture field walkthrough"],
+    "Cultural Explainers": ["traditional craft cultural process demo", "interactive art installation science demo", "cultural ceremony preparation walkthrough"],
+    "Drawing Tutorials": ["krita line art drawing tutorial full process", "perspective drawing step by step corrections", "figure sketching anatomy process"],
+    "Historical Analysis": ["animated historical map trade routes", "historical armor weapon mechanism demonstration", "archaeology excavation site process"],
+    "Book Reviews": ["pop up book art book page by page flip through", "comic panel layout visual analysis"],
+    "Celebrity Interviews": ["celebrity studio tour craft demo interview", "cooking with guest interview kitchen"],
+    "Art Exhibitions": ["museum conservation restoration process", "exhibition installation behind the scenes"],
+    "Editorials": ["visual journalism data map animation editorial", "architectural model policy analysis"]
+  },
+  "Performance": {
+    "Parodies": ["scene recreation parody action comparison", "visual comedy movie parody props"],
+    "Talks": ["ted talk live demonstration props experiment", "stage talk magic illusion visual demo", "interactive robotics demo stage talk"],
+    "Sketches": ["physical comedy sketch props misunderstanding", "slapstick visual comedy short sketch", "mime visual comedy performance"],
+    "Storytime": ["whiteboard animation storytime drawing", "sand art storytelling live performance", "shadow puppet theater story performance"],
+    "Stand-up": ["prop comedy stage performance clean", "comedy magic routine stage full", "ventriloquist puppet comedy act clean"]
+  },
+  "Games": {
+    "Casual Game": ["minecraft redstone build tutorial survival", "yoshi crafted world gameplay walkthrough", "overcooked coop level strategy", "poly bridge engineering attempts", "satisfactory factory layout build"],
+    "Role Playing Game": ["zelda shrine puzzle walkthrough", "stardew valley farm layout day workflow", "pokemon puzzle gym walkthrough"],
+    "FPS Game": ["portal 2 chamber walkthrough", "splatoon turf war gameplay clean", "overwatch parkour workshop guide", "first person puzzle platformer walkthrough"],
+    "Sports Game": ["rocket league full match tactical replay", "forza horizon tuning and race walkthrough", "the crew developer walkthrough gameplay", "golf video game course strategy"]
+  }
+}

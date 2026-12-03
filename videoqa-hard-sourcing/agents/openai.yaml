@@ -1,0 +1,4 @@
+interface:
+  display_name: "高难 VideoQA 反向选片与爬取"
+  short_description: "按方案 C+ 高难出题特点反推 8 大类 67 小类爬取规律、检索词与本地自动预筛"
+  default_prompt: "使用 $videoqa-hard-sourcing 针对指定视频大类或候选视频目录，制定符合方案 C+ 难度特点的爬取策略或执行自动化预筛。"

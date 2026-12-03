@@ -1,0 +1,10 @@
+.env.local
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/downloads/
+data/*.json
+data/*.txt
+__pycache__/
+*.pyc
+.pytest_cache/

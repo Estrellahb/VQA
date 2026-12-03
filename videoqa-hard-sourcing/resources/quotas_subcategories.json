@@ -1,0 +1,146 @@
+{
+  "version": "1.0.0",
+  "source": "WorldSense-aligned 1,000-video delivery quota + Plan C+ empirical risk grading",
+  "total_quota": 1000,
+  "categories": [
+    {
+      "category_zh": "日常生活",
+      "category_en": "Daily Life",
+      "quota": 209,
+      "share": 0.209,
+      "empirical_risk": "medium_high_too_easy",
+      "subcategories": [
+        {"zh": "烹饪", "en": "Cooking", "quota": 49, "risk": "medium"},
+        {"zh": "家居改造", "en": "Home Improvement", "quota": 18, "risk": "low"},
+        {"zh": "护肤与化妆", "en": "Skincare & Makeup", "quota": 18, "risk": "medium"},
+        {"zh": "旅行", "en": "Travel", "quota": 18, "risk": "high_too_easy"},
+        {"zh": "营养与健康", "en": "Nutrition & Health", "quota": 17, "risk": "high_talking_head"},
+        {"zh": "绘画与摄影", "en": "Painting & Photography", "quota": 17, "risk": "low"},
+        {"zh": "恶作剧", "en": "Pranks", "quota": 13, "risk": "medium_redline"},
+        {"zh": "日常Vlog", "en": "Daily Vlogs", "quota": 13, "risk": "high_too_easy"},
+        {"zh": "开箱", "en": "Unboxing Videos", "quota": 11, "risk": "medium"},
+        {"zh": "DIY与手工", "en": "DIY & Crafts", "quota": 11, "risk": "low"},
+        {"zh": "家庭Vlog", "en": "Family Vlogs", "quota": 10, "risk": "high_too_easy"},
+        {"zh": "时尚", "en": "Fashion", "quota": 8, "risk": "high_too_easy"},
+        {"zh": "露营", "en": "Camping", "quota": 6, "risk": "medium"}
+      ]
+    },
+    {
+      "category_zh": "科技与科学",
+      "category_en": "Tech & Science",
+      "quota": 150,
+      "share": 0.15,
+      "empirical_risk": "low_difficulty_high_static_filter",
+      "subcategories": [
+        {"zh": "汽车", "en": "Auto", "quota": 29, "risk": "low"},
+        {"zh": "太空任务", "en": "Space Missions", "quota": 16, "risk": "low"},
+        {"zh": "工程项目", "en": "Engineering Projects", "quota": 15, "risk": "low"},
+        {"zh": "科学讲解", "en": "Science Explainers", "quota": 13, "risk": "high_talking_head"},
+        {"zh": "气候变化", "en": "Climate Change", "quota": 12, "risk": "high_talking_head"},
+        {"zh": "人工智能", "en": "Artificial Intelligence", "quota": 10, "risk": "high_static_screen"},
+        {"zh": "学术讲座", "en": "Academic Lectures", "quota": 9, "risk": "high_talking_head"},
+        {"zh": "生物学", "en": "Biology", "quota": 8, "risk": "medium"},
+        {"zh": "天文学", "en": "Astronomy", "quota": 8, "risk": "medium"},
+        {"zh": "化学", "en": "Chemistry", "quota": 8, "risk": "low"},
+        {"zh": "软件", "en": "Software", "quota": 8, "risk": "medium_watermark_static"},
+        {"zh": "物理学", "en": "Physics", "quota": 7, "risk": "low"},
+        {"zh": "科技测评", "en": "Tech Reviews", "quota": 7, "risk": "medium"}
+      ]
+    },
+    {
+      "category_zh": "音乐",
+      "category_en": "Music",
+      "quota": 146,
+      "share": 0.146,
+      "empirical_risk": "high_audio_dependency",
+      "subcategories": [
+        {"zh": "音乐视频", "en": "Music Videos", "quota": 49, "risk": "high_fast_cuts_audio"},
+        {"zh": "翻唱／翻奏（Covers）", "en": "Covers", "quota": 48, "risk": "high_static_audio"},
+        {"zh": "混音", "en": "Remixes", "quota": 33, "risk": "high_caption_spoiler_static"},
+        {"zh": "音乐过程讲解（Walkthroughs）", "en": "Walkthroughs", "quota": 16, "risk": "medium_caption_spoiler"}
+      ]
+    },
+    {
+      "category_zh": "体育",
+      "category_en": "Sports",
+      "quota": 127,
+      "share": 0.127,
+      "empirical_risk": "medium_offframe_violence",
+      "subcategories": [
+        {"zh": "拳击", "en": "Boxing", "quota": 32, "risk": "critical_violence_blood"},
+        {"zh": "美式橄榄球（Football）", "en": "Football", "quota": 20, "risk": "medium_offframe"},
+        {"zh": "其他体育", "en": "Other Sports", "quota": 17, "risk": "low"},
+        {"zh": "钓鱼", "en": "Fishing", "quota": 15, "risk": "medium"},
+        {"zh": "机动车竞速（Motorsport）", "en": "Motorsport", "quota": 9, "risk": "low"},
+        {"zh": "足球（Soccer）", "en": "Soccer", "quota": 8, "risk": "medium_offframe"},
+        {"zh": "健身", "en": "Fitness", "quota": 7, "risk": "medium"},
+        {"zh": "游泳", "en": "swimming", "quota": 5, "risk": "low"},
+        {"zh": "篮球", "en": "Basketball", "quota": 4, "risk": "medium_offframe"},
+        {"zh": "保龄球", "en": "Bowling Ball", "quota": 4, "risk": "low"},
+        {"zh": "徒步", "en": "Hiking", "quota": 3, "risk": "high_too_easy"},
+        {"zh": "非机动车竞速（Racing）", "en": "Racing", "quota": 3, "risk": "low"}
+      ]
+    },
+    {
+      "category_zh": "影视",
+      "category_en": "Film & TV",
+      "quota": 116,
+      "share": 0.116,
+      "empirical_risk": "medium_fast_cuts_talking",
+      "subcategories": [
+        {"zh": "电影预告", "en": "Film Trailers", "quota": 27, "risk": "high_short_fast_cuts"},
+        {"zh": "短片", "en": "Short Films", "quota": 19, "risk": "low"},
+        {"zh": "纪录片", "en": "Documentaries", "quota": 16, "risk": "low"},
+        {"zh": "纪录专题（Documentary Profiles）", "en": "Documentary Profiles", "quota": 15, "risk": "low"},
+        {"zh": "活动直播", "en": "Event Livestreams", "quota": 15, "risk": "high_talking_head"},
+        {"zh": "影评", "en": "Movie Reviews", "quota": 15, "risk": "high_talking_head"},
+        {"zh": "国际新闻", "en": "World News", "quota": 9, "risk": "high_talking_head"}
+      ]
+    },
+    {
+      "category_zh": "文化与政治",
+      "category_en": "Culture & Politics",
+      "quota": 100,
+      "share": 0.1,
+      "empirical_risk": "high_too_easy_talking_head",
+      "subcategories": [
+        {"zh": "政治", "en": "Politics", "quota": 31, "risk": "critical_talking_head"},
+        {"zh": "社会评论", "en": "Social Commentary", "quota": 15, "risk": "critical_talking_head"},
+        {"zh": "文化讲解", "en": "Cultural Explainers", "quota": 12, "risk": "medium"},
+        {"zh": "绘画教程", "en": "Drawing Tutorials", "quota": 10, "risk": "low"},
+        {"zh": "历史分析", "en": "Historical Analysis", "quota": 8, "risk": "high_talking_violence"},
+        {"zh": "书评", "en": "Book Reviews", "quota": 8, "risk": "critical_talking_head"},
+        {"zh": "名人访谈", "en": "Celebrity Interviews", "quota": 7, "risk": "critical_talking_head"},
+        {"zh": "艺术展览", "en": "Art Exhibitions", "quota": 5, "risk": "medium"},
+        {"zh": "社论", "en": "Editorials", "quota": 4, "risk": "critical_talking_head"}
+      ]
+    },
+    {
+      "category_zh": "表演",
+      "category_en": "Performance",
+      "quota": 87,
+      "share": 0.087,
+      "empirical_risk": "critical_100pct_historical_reject",
+      "subcategories": [
+        {"zh": "戏仿", "en": "Parodies", "quota": 21, "risk": "medium_redline"},
+        {"zh": "演讲／谈话", "en": "Talks", "quota": 21, "risk": "critical_talking_head"},
+        {"zh": "喜剧小品", "en": "Sketches", "quota": 18, "risk": "medium_audio_dialogue"},
+        {"zh": "故事讲述", "en": "Storytime", "quota": 14, "risk": "critical_talking_head"},
+        {"zh": "单口喜剧", "en": "Stand-up", "quota": 13, "risk": "critical_audio_static"}
+      ]
+    },
+    {
+      "category_zh": "游戏",
+      "category_en": "Games",
+      "quota": 65,
+      "share": 0.065,
+      "empirical_risk": "critical_content_redline",
+      "subcategories": [
+        {"zh": "休闲游戏", "en": "Casual Game", "quota": 22, "risk": "low"},
+        {"zh": "角色扮演游戏", "en": "Role Playing Game", "quota": 21, "risk": "high_violence_blood"},
+        {"zh": "第一人称射击游戏", "en": "FPS Game", "quota": 14, "risk": "critical_violence_blood"},
+        {"zh": "体育游戏", "en": "Sports Game", "quota": 8, "risk": "medium_commentary_redline"}
+      ]
+    }
+  ]
+}

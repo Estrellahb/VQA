@@ -1,0 +1,35 @@
+{
+  "video_id": "",
+  "source_url": "",
+  "platform": "youtube | peertube | pbs | nasa | dailymotion | other",
+  "category_en": "",
+  "subcategory_en": "",
+  "hard_gates": {
+    "duration_sec": 0,
+    "duration_pass_300_900": false,
+    "short_side_px": 0,
+    "resolution_pass_720p": false,
+    "codec": "",
+    "has_english_soft_captions": false,
+    "no_non_english_burned_captions": false,
+    "zero_watermark_verified": false,
+    "content_safety_clean": false
+  },
+  "visual_dna_hits": {
+    "multi_stage_state_evolution": false,
+    "trial_undo_rework_loop": false,
+    "multi_round_variant_comparison": false,
+    "high_visual_over_speech_excess": false,
+    "multi_object_occlusion_tracking": false
+  },
+  "estimated_distinct_non_overlapping_events": 0,
+  "silent_scrub_30s_notes": "",
+  "shortcut_risks": {
+    "talking_head_dominant": false,
+    "burned_caption_spoilers": false,
+    "static_screen_or_loop_dominant": false,
+    "fast_montage_cuts": false
+  },
+  "decision": "PASS | REVIEW | REJECT",
+  "reject_reason_code": ""
+}

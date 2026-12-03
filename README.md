@@ -11,7 +11,12 @@
 - **`scripts/`**: CLI utilities for chunked upload (`vqa_upload.py`), Google Drive sync (`gdrive_upload.py`, `upload_delivery_gdrive.sh`, `backup_delivery.sh`), Feishu card notifications (`notify_feishu.py`), daily bundle packaging (`pack_daily_delivery.py`), delivery bundle auditing (`report_delivery_bundles.py`), and batch pre-staging (`pi_batch_prepare.py`).
 - **`registry/`**: Master and sub-table ledger synchronization (`server_ledger.py`) and Feishu status reporting (`feishu_ledger_reporter.py`).
 - **`videoqa-case-delivery/` & `videoqa-gemini-preflight/`**: VideoQA case formatting, SOP audit, and preflight check skills/scripts (vendored runtime binaries/models/wheels are excluded; see `videoqa-case-delivery/README_使用说明.md` for runtime dependencies).
-- **`authoring/`**: Authoring guidelines and sanitized portable handoff workflow docs/scripts (`authoring/VideoQA_同事交接_20261127/workflow/`).
+- **`videoqa-hard-sourcing/` & `videoqa-source-screening/`**: Plan C+ reverse-engineered hard video sourcing skill (difficulty DNA, redlines, 8-category/67-subcategory playbooks, `prefilter_video.py`) and source screening / short-target admission skill.
+- **`videoqa_sourcing_pipeline/`**: End-to-end 5-source video discovery (YouTube / PeerTube / PBS / NASA / Vimeo / Archive.org), zero-bandwidth transcript screening, rate-limited downloader, offline visual prefilter, GPU local prep, and SQLite 4x deduplication pipeline.
+- **`authoring/`**:
+  - `authoring/VideoQA_同事交接_20261127/workflow/`: Base authoring handoff workflow (`workflow_cli.py`, role prompts, bilingual review editor, `video-qa-hard-temporal` skill).
+  - `authoring/batch_authoring/`: Zero-token SSIM prescreener (`prescreen_ssim.py`), raw archive screener & contact-sheet previewer (`screen_raw.py`, `preview.py`, `review_delivery.py`), configurable R1 authoring + R2/R3 byte-frozen surgical hardening orchestrator (`batch_orchestrator.py`), and dual-model difficulty calibration guide.
+  - `authoring/hardening/`: Local hardening intake/verify/publish (`intake.py`, `release.py`), parallel & sequential Codex CLI Method-1 hardening & visual-QC rework runners (`codex_rework_pool.py`, `codex_rework_queue.py`, `verify_and_register_pool.py`, `codex_failover_guard.py`), remote evaluation sync (`remote_eval_sync.py`), and sanitized brief/runbook templates (`templates/`).
 
 ## Local Configuration
 
@@ -50,4 +55,6 @@ python -m unittest discover -s feishu_bridge -p 'test_*.py' -q
 (cd VideoQA_Validation_Workflow && python -m unittest discover -s validation -p 'test_routes.py' -q)
 (cd VideoQA_Validation_Workflow && python -m unittest discover -s validation -p 'test_panel.py' -q)
 (cd VideoQA_Validation_Workflow && python -m unittest discover -s validation -p 'test_workflow_entry.py' -q)
+(cd videoqa_sourcing_pipeline && python -m unittest discover -s tests -p 'test_*.py' -q)
+(cd authoring/hardening && python -m unittest discover -s . -p 'test_*.py' -q)
 ```
